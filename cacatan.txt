@@ -1,0 +1,9 @@
+
+Halo!
+
+Nama: morang09
+Proyek: Belajar GitHub
+Perangkat: Android
+Tujuan: Belajar membuat website, aplikasi, dan AI.
+
+Ini adalah file pertama saya.
